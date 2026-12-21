@@ -1,0 +1,121 @@
+# EAGT Blockchain — reference host environment snapshot
+# Exported by the project maintainer; normalized for public release.
+# Original pip freeze SHA-256: f872e249e7f2e9db1a623c6381ecd5891caf528aa0cd32ec0a4d6e6ef6b4a7a0
+# The 109 pinned package entries are unchanged. The editable project
+# path was replaced with the repository-relative path (-e .).
+# This is an environment inventory, not a universal or hash-locked installer.
+# It contains Linux/CUDA packages and optional tooling; select compatible
+# wheels and follow REPRODUCIBILITY.md before attempting installation.
+# The snapshot does not capture the PyG local patch, interpreter, OS,
+# wheel hashes/build provenance, or historical training environment.
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.5
+aiosignal==1.4.0
+annotated-doc==0.0.5
+anyio==4.15.1
+ast_serialize==0.13.1
+attrs==26.1.0
+basedpyright==1.40.2
+certifi==2026.10.23
+cffi==2.1.1
+charset-normalizer==3.5.2
+click==8.5.0
+cloudpickle==3.1.2
+contourpy==1.4.0
+cryptography==50.0.2
+cuda-toolkit==13.2.2
+cycler==0.12.1
+# Editable EAGT project install (from repository root).
+-e .
+filelock==4.2.4
+fonttools==4.69.1
+frozenlist==1.8.0
+fsspec==2026.9.0
+h11==0.16.0
+hf-xet==1.7.0
+httpcore2==2.16.0
+httpx2==2.16.0
+huggingface_hub==2.3.0
+idna==3.20
+iniconfig==2.3.1
+Jinja2==3.1.6
+joblib==1.6.0
+kiwisolver==1.5.1
+librt==0.16.0
+markdown-it-py==4.2.0
+MarkupSafe==3.0.4
+matplotlib==3.11.2
+mdurl==0.1.2
+mpmath==1.3.0
+multidict==7.2.0
+mypy==2.4.1
+mypy_extensions==1.1.0
+narwhals==2.27.1
+networkx==3.7
+nodeenv==1.11.0
+nodejs-wheel-binaries==24.19.0
+numpy==2.5.4
+numpy-typing-compat==20260602.2.5
+nvidia-cublas==13.4.1.3
+nvidia-cuda-cccl==13.3.4.3.1
+nvidia-cuda-cupti==13.2.86
+nvidia-cuda-nvrtc==13.2.86
+nvidia-cuda-runtime==13.2.86
+nvidia-cudnn-cu13==9.26.0.51
+nvidia-cufft==12.2.0.57
+nvidia-cufile==1.17.1.22
+nvidia-curand==10.4.0.35
+nvidia-cusolver==12.2.0.11
+nvidia-cusparse==12.7.10.12
+nvidia-cusparselt-cu13==0.8.1
+nvidia-nccl-cu13==2.30.7
+nvidia-nvjitlink==13.4.92
+nvidia-nvshmem-cu13==3.7.2
+nvidia-nvtx==13.2.86
+optype==0.19.0
+packaging==26.3
+pandas==3.1.0
+pandas-stubs==3.1.0.261029
+pathspec==1.1.1
+pillow==13.0.0
+pluggy==1.7.0
+propcache==0.5.4
+psutil==7.2.2
+pycparser==3.12
+Pygments==2.21.0
+pyparsing==3.3.3
+pyrefly==1.4.0
+pyright==1.1.414
+pytest==9.2.0
+python-dateutil==3.0.0
+PyYAML==6.0.3
+regex==2026.9.29
+requests==2.34.2
+rich==15.0.0
+ruff==0.17.3
+safetensors==0.8.0
+scikit-learn==1.9.1
+scikit-learn-stubs==0.0.3
+scipy==1.18.1
+scipy-stubs==1.18.1.1
+sentence-transformers==6.2.0
+setuptools==84.2.1
+shellingham==1.5.4
+six==1.17.0
+sympy==1.14.0
+threadpoolctl==3.7.0
+tokenizers==0.23.3
+torch==2.15.0
+torch-geometric==2.8.1
+tqdm==4.70.1
+transformers==5.20.2
+triton==3.9.0
+truststore==0.10.5
+typer==0.27.3
+types-PyYAML==6.0.12.20261030
+typing_extensions==4.16.0
+tzdata==2026.5
+urllib3==2.8.0
+wheel==0.48.0
+xxhash==4.0.2
+yarl==1.25.1

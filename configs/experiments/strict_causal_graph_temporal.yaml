@@ -1,0 +1,81 @@
+name: elliptic_pp_strict_causal_graph_temporal_v1
+reference_experiment_config: configs/experiments/classical_baselines.yaml
+
+inputs:
+  strict_causal_snapshots: data/processed/elliptic_pp/strict_causal_actor_snapshots.csv
+  strict_causal_temporal_edges: data/processed/elliptic_pp/strict_causal_address_edges.csv
+  strict_causal_audit: results/reproducibility/elliptic_pp_strict_causal_audit.json
+  t17_results_audit: results/reproducibility/strict_causal_temporal_transformer_results_audit.json
+
+outputs:
+  metrics: results/metrics/strict_causal_graph_temporal.csv
+  efficiency: results/metrics/strict_causal_graph_temporal_efficiency.csv
+  selection: results/metrics/strict_causal_graph_temporal_lr_selection.csv
+  predictions: results/predictions/strict_causal_graph_temporal
+  manifest: results/reproducibility/strict_causal_graph_temporal_manifest.json
+
+expected:
+  strict_causal_audit_status: PASSED
+  t17_results_audit_status: PASSED
+  t18_gate: UNBLOCKED
+  predictor_count: 9
+  predictors:
+    - sent_tx_count_so_far
+    - received_tx_count_so_far
+    - incident_tx_count_so_far
+    - unique_sent_tx_count_so_far
+    - unique_received_tx_count_so_far
+    - active_timesteps_so_far
+    - first_seen_timestep
+    - last_seen_timestep_so_far
+    - lifetime_timesteps_so_far
+
+graph:
+  train_cutoff: 30
+  add_reverse_edges: true
+  include_self_loops: true
+
+temporal:
+  sequence_length: 16
+  history_scope: same_address
+  history_policy: snapshots_lte_prediction_time
+  truncation: most_recent
+  padding: left_zero
+  current_state_included: true
+  future_snapshot_backfill: false
+
+preprocessing:
+  standardize: true
+  fit_on: unique_train_address_states_lte_t30
+  preserve_padding_zero: true
+
+model:
+  input_dim: 9
+
+  graph_hidden_dims: [64, 32]
+  graph_dropout: 0.20
+
+  temporal_d_model: 64
+  temporal_num_heads: 4
+  temporal_num_layers: 2
+  temporal_dim_feedforward: 128
+  temporal_dropout: 0.20
+
+  fusion_hidden_dim: 64
+  fusion_dropout: 0.20
+
+  batch_size: 2048
+
+  optimizer: adamw
+  loss: weighted_bce
+  candidate_learning_rates: [0.0003, 0.001]
+  weight_decay: 0.0001
+  max_epochs: 100
+  patience: 12
+  min_delta: 0.0001
+  gradient_clip_norm: 5.0
+  device: auto
+
+calibration:
+  ece_bins: 15
+  ece_binning: equal_width

@@ -1,0 +1,54 @@
+name: elliptic_pp_strict_causal_graphsage_v1
+reference_experiment_config: configs/experiments/classical_baselines.yaml
+
+inputs:
+  strict_causal_snapshots: data/processed/elliptic_pp/strict_causal_actor_snapshots.csv
+  strict_causal_temporal_edges: data/processed/elliptic_pp/strict_causal_address_edges.csv
+  strict_causal_audit: results/reproducibility/elliptic_pp_strict_causal_audit.json
+  t13_results_audit: results/reproducibility/strict_causal_mlp_results_audit.json
+
+outputs:
+  metrics: results/metrics/strict_causal_graphsage.csv
+  efficiency: results/metrics/strict_causal_graphsage_efficiency.csv
+  predictions: results/predictions/strict_causal_graphsage
+  manifest: results/reproducibility/strict_causal_graphsage_manifest.json
+
+expected:
+  strict_causal_audit_status: PASSED
+  t13_results_audit_status: PASSED
+  t14_gate: UNBLOCKED
+  predictor_count: 9
+  predictors:
+    - sent_tx_count_so_far
+    - received_tx_count_so_far
+    - incident_tx_count_so_far
+    - unique_sent_tx_count_so_far
+    - unique_received_tx_count_so_far
+    - active_timesteps_so_far
+    - first_seen_timestep
+    - last_seen_timestep_so_far
+    - lifetime_timesteps_so_far
+
+graph:
+  train_cutoff: 30
+  validation_selection_timestep: 34
+  add_reverse_edges: true
+  include_self_loops: false
+
+model:
+  hidden_dims: [64, 32]
+  dropout: 0.20
+  aggregation: mean
+  loss: weighted_bce
+  optimizer: adamw
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  max_epochs: 100
+  patience: 12
+  min_delta: 0.0001
+  gradient_clip_norm: 5.0
+  device: auto
+
+calibration:
+  ece_bins: 15
+  ece_binning: equal_width

@@ -1,0 +1,27 @@
+name: elliptic_pp_actors_temporal_v1
+dataset_config: configs/datasets/elliptic_pp_actors.yaml
+
+windows:
+  train: [1, 30]
+  validation: [31, 34]
+  test_near: [35, 41]
+  test_far: [42, 49]
+
+labels:
+  illicit: "1"
+  licit: "2"
+  unknown: "3"
+
+policy:
+  supervised_labels: ["1", "2"]
+  retain_unknown_for_graph_context: true
+  require_disjoint_timesteps: true
+  require_complete_timestep_coverage: true
+  expected_first_timestep: 1
+  expected_last_timestep: 49
+
+outputs:
+  manifest: splits/elliptic_pp_actors_temporal_v1.json
+  assignments: splits/elliptic_pp_actors_temporal_v1.csv
+  overlap: results/reproducibility/elliptic_pp_actors_temporal_overlap.json
+  summary: results/tables/elliptic_pp_actors_temporal_split_summary.csv

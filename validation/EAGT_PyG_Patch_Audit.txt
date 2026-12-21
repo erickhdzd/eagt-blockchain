@@ -1,0 +1,36 @@
+Python: 3.15.3 (main, Dec  8 2026, 16:11:46) [GCC 16.2.0]
+PyTorch: 2.15.0
+PyG: 2.8.1
+typing._eval_type signature: (t, globalns, localns, type_params, *, recursive_guard=frozenset(), format=None, owner=None, parent_fwdref=None, prefer_fwd_module=False)
+
+Preflight validation: PASS
+
+PATCHED: torch_geometric/nn/pool/select/base.py
+Original: d4f86e301aa6006b1caf811196e4476a9678f8670c30b79b96eb91241d1eb26b
+Modified: 2f8f18cd2773b6ea967ab2554b43838e261991fa2e7e909e10e3e0b42bb0ce76
+
+PATCHED: torch_geometric/nn/pool/connect/base.py
+Original: dab2ce082e4d190ec222bad8fbfcd6b57295716e8c3eb5493bbb45c491f0e26d
+Modified: 9e205764b9b0a54b3e6eb912b38fb2be2fc5e337ea581e8f1f42ef81c9304d9c
+
+PATCHED: torch_geometric/inspector.py
+Original: 9ca8b9a38327eb1b06d04c751ae753110b7f12a9c5f6670ca86b69ed2861f6c4
+Modified: 3af9b22fd42c1cd1138bc00bb89c5c2888180b2121f03375b8fa51605fca6862
+
+PATCHED: project/src/models/_pyg_compat.py
+Original: 838f2a4066371a1a88da101fbced70a29725d89a1b247b67fffafe28208dd051
+Modified: 823478e8f33f4cddfc66da993fdcd79dc5638f60ef3207f8fb8ac5fb26bcd386
+
+========== SUMMARY ==========
+External files patched: 3
+Project files patched: 1
+Original files backed up: 4
+Warning suppressions introduced: 0
+Global monkey patches introduced: 0
+Training: NONE
+GPU: NONE
+Checkpoints modified: NONE
+Scientific results modified: NONE
+Backup: [local-project-parent]/EAGT_PyG_2_8_1_Backup
+Manifest: [local-project-parent]/EAGT_PyG_2_8_1_Backup/manifest.json
+PATCH APPLICATION: PASS

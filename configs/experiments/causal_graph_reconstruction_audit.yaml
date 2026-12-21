@@ -1,0 +1,10 @@
+name: "elliptic_pp_causal_graph_reconstruction_audit_v1"
+
+inputs:
+  addr_addr: "data/raw/elliptic_pp/actors/AddrAddr_edgelist.csv"
+  addr_tx: "data/raw/elliptic_pp/actors/AddrTx_edgelist.csv"
+  tx_addr: "data/raw/elliptic_pp/actors/TxAddr_edgelist.csv"
+  transaction_features: "data/raw/elliptic_pp/transactions/txs_features.csv"
+
+outputs:
+  summary: "results/reproducibility/elliptic_pp_causal_graph_reconstruction_audit.json"

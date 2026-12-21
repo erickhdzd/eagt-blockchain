@@ -1,0 +1,2 @@
+# Preserve exact byte sequences of the release manifest across OS checkouts.
+* -text

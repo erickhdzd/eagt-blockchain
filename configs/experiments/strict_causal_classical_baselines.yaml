@@ -1,0 +1,28 @@
+name: "elliptic_pp_strict_causal_classical_baselines_v1"
+
+reference_experiment_config: "configs/experiments/classical_baselines.yaml"
+
+inputs:
+  strict_causal_snapshots: "data/processed/elliptic_pp/strict_causal_actor_snapshots.csv"
+  strict_causal_audit: "results/reproducibility/elliptic_pp_strict_causal_audit.json"
+
+outputs:
+  metrics: "results/metrics/strict_causal_classical_baselines.csv"
+  efficiency: "results/metrics/strict_causal_classical_baselines_efficiency.csv"
+  predictions: "results/predictions/strict_causal_classical_baselines"
+  manifest: "results/reproducibility/strict_causal_classical_baselines_manifest.json"
+
+expected:
+  audit_status: "PASSED"
+  scientific_freeze_ready: true
+  predictor_count: 9
+  predictors:
+    - "sent_tx_count_so_far"
+    - "received_tx_count_so_far"
+    - "incident_tx_count_so_far"
+    - "unique_sent_tx_count_so_far"
+    - "unique_received_tx_count_so_far"
+    - "active_timesteps_so_far"
+    - "first_seen_timestep"
+    - "last_seen_timestep_so_far"
+    - "lifetime_timesteps_so_far"

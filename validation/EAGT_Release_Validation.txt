@@ -1,0 +1,89 @@
+Python 3.15.3
+PyG patch verified; files changed: 0
+96 files already formatted
+All checks passed!
+Success: no issues found in 96 source files
+........................................................................ [ 56%]
+.......................................................                  [100%]
+127 passed in 4.38s
+PyG SAGEConv full-graph vs targeted two-layer: PASS (100 cases x 4 chunk sizes)
+Maximum absolute logit difference: 8.94069672e-08; rtol=1e-05; atol=1e-05
+Comparisons: 400; directed duplicate edges, self-loops, empty edges tested
+Training: NONE; GPU: NONE; BTG files/checkpoints modified: NONE
+Synthetic two-layer mean-aggregation equivalence: PASS (200 cases x 4 chunk sizes)
+Zero-degree roots, repeated incidences, and empty edge lists included
+Training: NONE; GPU: NONE; project files modified: NONE
+Frontier lookup already fixed.
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=4; roots=2; block_limit=16; stage=read
+BTG chunked: 4/4; blocks=1; elapsed_s=0.0; messages_s=4,965; eta_min=0.0
+BTG chunked: messages=7; roots=2; block_limit=16; stage=read
+BTG chunked: 7/7; blocks=1; elapsed_s=0.0; messages_s=17,851; eta_min=0.0
+BTG chunked: messages=7; roots=2; block_limit=16; stage=read
+BTG chunked: 7/7; blocks=1; elapsed_s=0.0; messages_s=21,006; eta_min=0.0
+BTG chunked: messages=12; roots=3; block_limit=16; stage=read
+BTG chunked: 12/12; blocks=1; elapsed_s=0.0; messages_s=28,896; eta_min=0.0
+BTG chunked: messages=12; roots=3; block_limit=16; stage=read
+BTG chunked: 12/12; blocks=1; elapsed_s=0.0; messages_s=34,003; eta_min=0.0
+BTG chunked: messages=16; roots=4; block_limit=16; stage=read
+BTG chunked: 16/16; blocks=1; elapsed_s=0.0; messages_s=61,131; eta_min=0.0
+BTG chunked: messages=18; roots=4; block_limit=16; stage=read
+BTG chunked: 18/18; blocks=2; elapsed_s=0.0; messages_s=47,253; eta_min=0.0
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=4; roots=2; block_limit=16; stage=read
+BTG chunked: 4/4; blocks=1; elapsed_s=0.0; messages_s=27,121; eta_min=0.0
+BTG chunked: messages=8; roots=3; block_limit=16; stage=read
+BTG chunked: 8/8; blocks=1; elapsed_s=0.0; messages_s=40,018; eta_min=0.0
+BTG chunked: messages=9; roots=3; block_limit=16; stage=read
+BTG chunked: 9/9; blocks=1; elapsed_s=0.0; messages_s=27,828; eta_min=0.0
+BTG chunked: messages=12; roots=3; block_limit=16; stage=read
+BTG chunked: 12/12; blocks=1; elapsed_s=0.0; messages_s=30,687; eta_min=0.0
+BTG chunked: messages=12; roots=3; block_limit=16; stage=read
+BTG chunked: 12/12; blocks=1; elapsed_s=0.0; messages_s=34,277; eta_min=0.0
+BTG chunked: messages=13; roots=3; block_limit=16; stage=read
+BTG chunked: 13/13; blocks=1; elapsed_s=0.0; messages_s=34,449; eta_min=0.0
+BTG chunked: messages=13; roots=3; block_limit=16; stage=read
+BTG chunked: 13/13; blocks=1; elapsed_s=0.0; messages_s=45,812; eta_min=0.0
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=6; roots=2; block_limit=16; stage=read
+BTG chunked: 6/6; blocks=1; elapsed_s=0.0; messages_s=18,573; eta_min=0.0
+BTG chunked: messages=8; roots=3; block_limit=16; stage=read
+BTG chunked: 8/8; blocks=1; elapsed_s=0.0; messages_s=25,265; eta_min=0.0
+BTG chunked: messages=14; roots=5; block_limit=16; stage=read
+BTG chunked: 14/14; blocks=1; elapsed_s=0.0; messages_s=73,603; eta_min=0.0
+BTG chunked: messages=16; roots=5; block_limit=16; stage=read
+BTG chunked: 16/16; blocks=1; elapsed_s=0.0; messages_s=96,079; eta_min=0.0
+BTG chunked: messages=18; roots=5; block_limit=16; stage=read
+BTG chunked: 18/18; blocks=2; elapsed_s=0.0; messages_s=64,493; eta_min=0.0
+BTG chunked: messages=20; roots=5; block_limit=16; stage=read
+BTG chunked: 20/20; blocks=2; elapsed_s=0.0; messages_s=72,302; eta_min=0.0
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=3; roots=2; block_limit=16; stage=read
+BTG chunked: 3/3; blocks=1; elapsed_s=0.0; messages_s=12,124; eta_min=0.0
+BTG chunked: messages=5; roots=2; block_limit=16; stage=read
+BTG chunked: 5/5; blocks=1; elapsed_s=0.0; messages_s=13,101; eta_min=0.0
+BTG chunked: messages=8; roots=3; block_limit=16; stage=read
+BTG chunked: 8/8; blocks=1; elapsed_s=0.0; messages_s=22,920; eta_min=0.0
+BTG chunked: messages=9; roots=3; block_limit=16; stage=read
+BTG chunked: 9/9; blocks=1; elapsed_s=0.0; messages_s=30,780; eta_min=0.0
+BTG chunked: messages=11; roots=3; block_limit=16; stage=read
+BTG chunked: 11/11; blocks=1; elapsed_s=0.0; messages_s=38,890; eta_min=0.0
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=5; roots=2; block_limit=16; stage=read
+BTG chunked: 5/5; blocks=1; elapsed_s=0.0; messages_s=13,889; eta_min=0.0
+BTG chunked: messages=8; roots=3; block_limit=16; stage=read
+BTG chunked: 8/8; blocks=1; elapsed_s=0.0; messages_s=23,123; eta_min=0.0
+BTG chunked: messages=13; roots=4; block_limit=16; stage=read
+BTG chunked: 13/13; blocks=1; elapsed_s=0.0; messages_s=50,584; eta_min=0.0
+BTG chunked: messages=15; roots=4; block_limit=16; stage=read
+BTG chunked: 15/15; blocks=1; elapsed_s=0.0; messages_s=57,941; eta_min=0.0
+BTG causal streaming vs original graph: PASS (40 cases); maximum absolute logit difference 1.1920929e-07
+Only synthetic BTG index used; no real BTG data, training, or checkpoint access.
+No broken requirements found.
+FINAL: PASS

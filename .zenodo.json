@@ -1,0 +1,20 @@
+{
+  "title": "EAGT Blockchain: Research Software for Auditing Feature Leakage, Structural Learning and Generalization in Blockchain Forensics",
+  "description": "Research software for retrospective temporal feature-availability and structural-learning audits on Elliptic++, DIAM Ethereum-S, Ethereum-P and Bitcoin-M, and Bitcoin Temporal Graph. Includes synthetic validation, archived-analysis scripts and data-provenance records. Does not include raw datasets, model weights or per-observation prediction artifacts.",
+  "creators": [
+    {
+      "name": "Hernández Díaz, Erick Armando"
+    }
+  ],
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "blockchain forensics",
+    "temporal leakage",
+    "graph neural networks",
+    "distribution shift",
+    "reproducibility"
+  ]
+}

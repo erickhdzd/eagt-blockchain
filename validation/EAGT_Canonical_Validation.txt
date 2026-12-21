@@ -1,0 +1,103 @@
+========== ENVIRONMENT ==========
+Python 3.15.3
+========== RUFF FORMAT ==========
+93 files already formatted
+========== RUFF CHECK ==========
+All checks passed!
+========== MYPY ==========
+Success: no issues found in 95 source files
+========== COMPILATION ==========
+========== IMPORTS ==========
+Imports: PASS
+========== PYTEST ==========
+........................................................................ [ 56%]
+.......................................................                  [100%]
+127 passed in 4.17s
+========== GRAPHSAGE EQUIVALENCE ==========
+PyG SAGEConv full-graph vs targeted two-layer: PASS (100 cases x 4 chunk sizes)
+Maximum absolute logit difference: 8.94069672e-08; rtol=1e-05; atol=1e-05
+Comparisons: 400; directed duplicate edges, self-loops, empty edges tested
+Training: NONE; GPU: NONE; BTG files/checkpoints modified: NONE
+========== STREAMING EQUIVALENCE ==========
+Synthetic two-layer mean-aggregation equivalence: PASS (200 cases x 4 chunk sizes)
+Zero-degree roots, repeated incidences, and empty edge lists included
+Training: NONE; GPU: NONE; project files modified: NONE
+========== CAUSAL STREAMING ==========
+Frontier lookup already fixed.
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=4; roots=2; block_limit=16; stage=read
+BTG chunked: 4/4; blocks=1; elapsed_s=0.0; messages_s=3,962; eta_min=0.0
+BTG chunked: messages=7; roots=2; block_limit=16; stage=read
+BTG chunked: 7/7; blocks=1; elapsed_s=0.0; messages_s=15,160; eta_min=0.0
+BTG chunked: messages=7; roots=2; block_limit=16; stage=read
+BTG chunked: 7/7; blocks=1; elapsed_s=0.0; messages_s=39,549; eta_min=0.0
+BTG chunked: messages=12; roots=3; block_limit=16; stage=read
+BTG chunked: 12/12; blocks=1; elapsed_s=0.0; messages_s=27,238; eta_min=0.0
+BTG chunked: messages=12; roots=3; block_limit=16; stage=read
+BTG chunked: 12/12; blocks=1; elapsed_s=0.0; messages_s=33,264; eta_min=0.0
+BTG chunked: messages=16; roots=4; block_limit=16; stage=read
+BTG chunked: 16/16; blocks=1; elapsed_s=0.0; messages_s=60,141; eta_min=0.0
+BTG chunked: messages=18; roots=4; block_limit=16; stage=read
+BTG chunked: 18/18; blocks=2; elapsed_s=0.0; messages_s=46,802; eta_min=0.0
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=4; roots=2; block_limit=16; stage=read
+BTG chunked: 4/4; blocks=1; elapsed_s=0.0; messages_s=27,303; eta_min=0.0
+BTG chunked: messages=8; roots=3; block_limit=16; stage=read
+BTG chunked: 8/8; blocks=1; elapsed_s=0.0; messages_s=52,040; eta_min=0.0
+BTG chunked: messages=9; roots=3; block_limit=16; stage=read
+BTG chunked: 9/9; blocks=1; elapsed_s=0.0; messages_s=26,497; eta_min=0.0
+BTG chunked: messages=12; roots=3; block_limit=16; stage=read
+BTG chunked: 12/12; blocks=1; elapsed_s=0.0; messages_s=29,984; eta_min=0.0
+BTG chunked: messages=12; roots=3; block_limit=16; stage=read
+BTG chunked: 12/12; blocks=1; elapsed_s=0.0; messages_s=34,214; eta_min=0.0
+BTG chunked: messages=13; roots=3; block_limit=16; stage=read
+BTG chunked: 13/13; blocks=1; elapsed_s=0.0; messages_s=34,470; eta_min=0.0
+BTG chunked: messages=13; roots=3; block_limit=16; stage=read
+BTG chunked: 13/13; blocks=1; elapsed_s=0.0; messages_s=45,528; eta_min=0.0
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=6; roots=2; block_limit=16; stage=read
+BTG chunked: 6/6; blocks=1; elapsed_s=0.0; messages_s=19,143; eta_min=0.0
+BTG chunked: messages=8; roots=3; block_limit=16; stage=read
+BTG chunked: 8/8; blocks=1; elapsed_s=0.0; messages_s=25,226; eta_min=0.0
+BTG chunked: messages=14; roots=5; block_limit=16; stage=read
+BTG chunked: 14/14; blocks=1; elapsed_s=0.0; messages_s=84,537; eta_min=0.0
+BTG chunked: messages=16; roots=5; block_limit=16; stage=read
+BTG chunked: 16/16; blocks=1; elapsed_s=0.0; messages_s=97,606; eta_min=0.0
+BTG chunked: messages=18; roots=5; block_limit=16; stage=read
+BTG chunked: 18/18; blocks=2; elapsed_s=0.0; messages_s=61,140; eta_min=0.0
+BTG chunked: messages=20; roots=5; block_limit=16; stage=read
+BTG chunked: 20/20; blocks=2; elapsed_s=0.0; messages_s=71,240; eta_min=0.0
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=3; roots=2; block_limit=16; stage=read
+BTG chunked: 3/3; blocks=1; elapsed_s=0.0; messages_s=12,160; eta_min=0.0
+BTG chunked: messages=5; roots=2; block_limit=16; stage=read
+BTG chunked: 5/5; blocks=1; elapsed_s=0.0; messages_s=13,000; eta_min=0.0
+BTG chunked: messages=8; roots=3; block_limit=16; stage=read
+BTG chunked: 8/8; blocks=1; elapsed_s=0.0; messages_s=22,970; eta_min=0.0
+BTG chunked: messages=9; roots=3; block_limit=16; stage=read
+BTG chunked: 9/9; blocks=1; elapsed_s=0.0; messages_s=31,641; eta_min=0.0
+BTG chunked: messages=11; roots=3; block_limit=16; stage=read
+BTG chunked: 11/11; blocks=1; elapsed_s=0.0; messages_s=38,788; eta_min=0.0
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=0; roots=1; block_limit=16; stage=read
+BTG chunked: messages=5; roots=2; block_limit=16; stage=read
+BTG chunked: 5/5; blocks=1; elapsed_s=0.0; messages_s=12,998; eta_min=0.0
+BTG chunked: messages=8; roots=3; block_limit=16; stage=read
+BTG chunked: 8/8; blocks=1; elapsed_s=0.0; messages_s=22,383; eta_min=0.0
+BTG chunked: messages=13; roots=4; block_limit=16; stage=read
+BTG chunked: 13/13; blocks=1; elapsed_s=0.0; messages_s=50,045; eta_min=0.0
+BTG chunked: messages=15; roots=4; block_limit=16; stage=read
+BTG chunked: 15/15; blocks=1; elapsed_s=0.0; messages_s=57,506; eta_min=0.0
+BTG causal streaming vs original graph: PASS (40 cases); maximum absolute logit difference 5.96046448e-08
+Only synthetic BTG index used; no real BTG data, training, or checkpoint access.
+========== DEPENDENCIES ==========
+No broken requirements found.
+========== SUPPRESSION AUDIT ==========
+Suppressions detected: NONE
+========== FINAL RESULT ==========
+CANONICAL VALIDATION: PASS

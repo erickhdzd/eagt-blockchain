@@ -1,0 +1,41 @@
+name: "elliptic_pp_strict_causal_audit_v1"
+
+inputs:
+  snapshots: "data/processed/elliptic_pp/strict_causal_actor_snapshots.csv"
+  temporal_edges: "data/processed/elliptic_pp/strict_causal_address_edges.csv"
+  static_addraddr: "data/raw/elliptic_pp/actors/AddrAddr_edgelist.csv"
+
+outputs:
+  summary: "results/reproducibility/elliptic_pp_strict_causal_audit.json"
+
+expected:
+  causal_snapshots: 920691
+  unique_wallets: 822942
+  temporal_address_edges: 2868964
+  timesteps:
+    min: 1
+    max: 49
+    count: 49
+  split_rows:
+    train: 543517
+    validation: 57754
+    test_near: 147382
+    test_far: 172038
+
+split_windows:
+  train: [1, 30]
+  validation: [31, 34]
+  test_near: [35, 41]
+  test_far: [42, 49]
+
+schema:
+  predictor_columns:
+    - "sent_tx_count_so_far"
+    - "received_tx_count_so_far"
+    - "incident_tx_count_so_far"
+    - "unique_sent_tx_count_so_far"
+    - "unique_received_tx_count_so_far"
+    - "active_timesteps_so_far"
+    - "first_seen_timestep"
+    - "last_seen_timestep_so_far"
+    - "lifetime_timesteps_so_far"

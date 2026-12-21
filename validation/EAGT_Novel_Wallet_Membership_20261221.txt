@@ -1,0 +1,14 @@
+Maintainer-reported output, 2026-12-21; copied from the project conversation.
+
+validation: 17878 IDs | MASK PASS
+SHA-256: f6f50cca1383593726817a1194eae143e00065d0c8e8975daf836b138fcd77ca
+test_near: 38508 IDs | MASK PASS
+SHA-256: d1426c1448fcacbdb6dfe431587270039552b67373af056312ac1c581041ae5c
+test_far: 55148 IDs | MASK PASS
+SHA-256: 71133af56e07a1bf28731f4ecff0e581ebe8536e67e39da506f5380ffd25ef88
+
+Novel-wallet prediction files verified: 120
+Training: NONE
+Inference: NONE
+Files modified: NONE
+NOVEL-WALLET MEMBERSHIP: PASS

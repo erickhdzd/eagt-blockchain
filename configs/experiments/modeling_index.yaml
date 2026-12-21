@@ -1,0 +1,20 @@
+name: "elliptic_pp_actors_temporal_v1_modeling"
+
+source:
+  split_config: "configs/experiments/temporal_split.yaml"
+  t11_validation: "results/reproducibility/elliptic_pp_actors_t11_split_validation.json"
+
+deduplication:
+  key_columns:
+    - "address"
+    - "timestep"
+  keep: "first"
+  require_zero_conflicting_feature_rows: true
+  expected_raw_temporal_rows: 1268260
+  expected_duplicate_excess_rows: 347569
+  expected_modeling_rows: 920691
+
+outputs:
+  modeling_assignments: "splits/elliptic_pp_actors_temporal_v1_modeling.csv"
+  freeze_manifest: "splits/elliptic_pp_actors_temporal_v1_freeze.json"
+  modeling_summary: "results/tables/elliptic_pp_actors_modeling_index_summary.csv"

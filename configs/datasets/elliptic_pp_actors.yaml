@@ -1,0 +1,73 @@
+dataset:
+  name: "Elliptic++ Actors"
+  version: "KDD-2023-public-release"
+  root: "data/raw/elliptic_pp/actors"
+
+integrity:
+  files:
+    AddrAddr_edgelist.csv:
+      sha256: "ffba894458e262a691e5e4d006f5dc1d0e069fabfe828f443fd157bf7f8393f2"
+      size_bytes: 200631481
+    AddrTx_edgelist.csv:
+      sha256: "f5f903f752387f66a1bccaeff54e293b2e8470fcddf5eb56b88aa06fd23a8f3b"
+      size_bytes: 21248388
+    TxAddr_edgelist.csv:
+      sha256: "9f5afbdde7bc3d91fb7a4655be55799d6504cd0063ae55a0753a5a41189932b8"
+      size_bytes: 36702878
+    wallets_classes.csv:
+      sha256: "4e5132c99f941666bf1fefd4100a1428d339c9252ec6987909e1adf8eac902f9"
+      size_bytes: 30421134
+    wallets_features.csv:
+      sha256: "317daca2810c355ddfdb8c0dab34cf11d1aa90567fe975090c7e5a901386eb77"
+      size_bytes: 606463522
+
+expected:
+  unique_wallets: 822942
+  temporal_interactions: 1268260
+  addr_addr_edges: 2868964
+  addr_tx_addr_edges: 1314241
+  time_steps: 49
+  features: 56
+  feature_count_semantics: "Official Elliptic++ convention: 56 features = Time step + 55 predictor attributes; address is excluded."
+  class_counts:
+    "1": 14266
+    "2": 251088
+    "3": 557588
+
+schema:
+  classes:
+    file: "wallets_classes.csv"
+    address_column_candidates:
+      - "address"
+      - "wallet"
+      - "wallet_address"
+    class_column_candidates:
+      - "class"
+      - "label"
+  features:
+    file: "wallets_features.csv"
+    address_column_candidates:
+      - "address"
+      - "wallet"
+      - "wallet_address"
+    timestep_column_candidates:
+      - "time_step"
+      - "timestep"
+      - "time step"
+      - "Time step"
+  edges:
+    addr_addr:
+      file: "AddrAddr_edgelist.csv"
+      address_endpoint_indices: [0, 1]
+    addr_tx:
+      file: "AddrTx_edgelist.csv"
+      address_endpoint_indices: [0]
+    tx_addr:
+      file: "TxAddr_edgelist.csv"
+      address_endpoint_indices: [1]
+
+audit:
+  chunk_size: 100000
+  strict_expected_counts: true
+  output_json: "results/reproducibility/elliptic_pp_actors_audit.json"
+  output_timestep_csv: "results/tables/elliptic_pp_actors_timestep_audit.csv"

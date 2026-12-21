@@ -1,0 +1,10 @@
+name: "elliptic_pp_actors_l2_temporal_audit_v1"
+
+dataset_config: "configs/datasets/elliptic_pp_actors.yaml"
+
+audit:
+  chunk_size: 100000
+
+outputs:
+  feature_dynamics: "results/reproducibility/elliptic_pp_actor_feature_temporal_dynamics.csv"
+  summary: "results/reproducibility/elliptic_pp_actor_l2_temporal_audit.json"

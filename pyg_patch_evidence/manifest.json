@@ -1,0 +1,28 @@
+{
+  "python": "3.15.3 (main, Dec  8 2026, 16:11:46) [GCC 16.2.0]",
+  "torch": "2.15.0",
+  "torch_geometric": "2.8.1",
+  "patch_version": "EAGT-PyG-2.8.1-Python315-v1",
+  "files": [
+    {
+      "path": "torch_geometric/nn/pool/select/base.py",
+      "original_sha256": "d4f86e301aa6006b1caf811196e4476a9678f8670c30b79b96eb91241d1eb26b",
+      "patched_sha256": "2f8f18cd2773b6ea967ab2554b43838e261991fa2e7e909e10e3e0b42bb0ce76"
+    },
+    {
+      "path": "torch_geometric/nn/pool/connect/base.py",
+      "original_sha256": "dab2ce082e4d190ec222bad8fbfcd6b57295716e8c3eb5493bbb45c491f0e26d",
+      "patched_sha256": "9e205764b9b0a54b3e6eb912b38fb2be2fc5e337ea581e8f1f42ef81c9304d9c"
+    },
+    {
+      "path": "torch_geometric/inspector.py",
+      "original_sha256": "9ca8b9a38327eb1b06d04c751ae753110b7f12a9c5f6670ca86b69ed2861f6c4",
+      "patched_sha256": "3af9b22fd42c1cd1138bc00bb89c5c2888180b2121f03375b8fa51605fca6862"
+    },
+    {
+      "path": "project/src/models/_pyg_compat.py",
+      "original_sha256": "838f2a4066371a1a88da101fbced70a29725d89a1b247b67fffafe28208dd051",
+      "patched_sha256": "823478e8f33f4cddfc66da993fdcd79dc5638f60ef3207f8fb8ac5fb26bcd386"
+    }
+  ]
+}

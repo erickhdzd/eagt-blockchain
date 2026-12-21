@@ -1,0 +1,68 @@
+[build-system]
+requires = ["setuptools>=84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+dependencies = [
+    "numpy==2.5.4",
+    "pandas",
+    "PyYAML==6.0.3",
+    "scikit-learn==1.9.1",
+    "scipy==1.18.1",
+    "torch==2.15.0",
+    "torch-geometric==2.8.1",
+    "matplotlib",
+]
+name = "eagt_blockchain"
+version = "1.0.0"
+description = "Strict-causal graph-temporal blockchain entity detection research."
+requires-python = ">=3.15.3,<3.16"
+authors = [{name = "EAGT Blockchain Project"}]
+license = {text = "MIT"}
+
+[project.optional-dependencies]
+learning = [
+    "scikit-learn-stubs==0.0.3",
+    "scipy-stubs==1.18.1.1",
+]
+cuda = [
+    "cuda-toolkit==13.2.2",
+]
+dev = [
+    "ast_serialize==0.13.1",
+    "cffi==2.1.1",
+    "cloudpickle==3.1.2",
+    "librt==0.16.0",
+    "mypy==2.4.1",
+    "mypy_extensions==1.1.0",
+    "numpy-typing-compat==20260602.2.5",
+    "optype==0.19.0",
+    "pandas-stubs==3.1.0.261029",
+    "pathspec==1.1.1",
+    "pyrefly==1.4.0",
+    "pytest==9.2.0",
+    "ruff==0.17.3",
+    "setuptools==84.2.1",
+    "types-PyYAML==6.0.12.20261030",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src", "src.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py315"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.15"
+strict = true
+warn_unused_configs = true
+mypy_path = "src"

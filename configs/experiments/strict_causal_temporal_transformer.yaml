@@ -1,0 +1,71 @@
+name: elliptic_pp_strict_causal_temporal_transformer_v1
+reference_experiment_config: configs/experiments/classical_baselines.yaml
+
+inputs:
+  strict_causal_snapshots: data/processed/elliptic_pp/strict_causal_actor_snapshots.csv
+  strict_causal_audit: results/reproducibility/elliptic_pp_strict_causal_audit.json
+  t16_results_audit: results/reproducibility/strict_causal_hgt_results_audit.json
+
+outputs:
+  metrics: results/metrics/strict_causal_temporal_transformer.csv
+  efficiency: results/metrics/strict_causal_temporal_transformer_efficiency.csv
+  predictions: results/predictions/strict_causal_temporal_transformer
+  manifest: results/reproducibility/strict_causal_temporal_transformer_manifest.json
+
+expected:
+  strict_causal_audit_status: PASSED
+  t16_results_audit_status: PASSED
+  t17_gate: UNBLOCKED
+  predictor_count: 9
+  predictors:
+    - sent_tx_count_so_far
+    - received_tx_count_so_far
+    - incident_tx_count_so_far
+    - unique_sent_tx_count_so_far
+    - unique_received_tx_count_so_far
+    - active_timesteps_so_far
+    - first_seen_timestep
+    - last_seen_timestep_so_far
+    - lifetime_timesteps_so_far
+
+temporal:
+  train_cutoff: 30
+  validation_selection_timestep: 34
+  sequence_length: 16
+  history_scope: same_address
+  history_policy: snapshots_lte_prediction_time
+  truncation: most_recent
+  padding: left_zero
+  current_state_included: true
+  future_snapshot_backfill: false
+
+preprocessing:
+  standardize: true
+  fit_on: unique_train_address_states_lte_t30
+  preserve_padding_zero: true
+
+model:
+  input_dim: 9
+  d_model: 64
+  num_heads: 4
+  num_layers: 2
+  dim_feedforward: 128
+  dropout: 0.20
+  activation: gelu
+  positional_embedding: learned
+  readout: final_valid_token
+  causal_attention: true
+  loss: weighted_bce
+  optimizer: adamw
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  batch_size: 2048
+  max_epochs: 100
+  patience: 12
+  min_delta: 0.0001
+  gradient_clip_norm: 5.0
+  device: auto
+
+calibration:
+  ece_bins: 15
+  ece_binning: equal_width

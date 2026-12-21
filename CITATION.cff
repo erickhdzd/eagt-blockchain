@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the versioned software record.
+title: 'EAGT Blockchain: Research Software for Auditing Feature Leakage, Structural
+  Learning and Generalization in Blockchain Forensics'
+type: software
+authors:
+- family-names: Hernández Díaz
+  given-names: Erick Armando
+version: 1.0.0
+license: MIT
+abstract: Research software for retrospective temporal feature-availability and structural-learning
+  audits on Elliptic++, DIAM Ethereum-S, Ethereum-P and Bitcoin-M, and Bitcoin Temporal
+  Graph. Includes synthetic validation, archived-analysis scripts and data-provenance
+  records. Does not include raw datasets, model weights or per-observation prediction
+  artifacts.
+keywords:
+- blockchain forensics
+- temporal leakage
+- graph neural networks
+- distribution shift
+- reproducibility

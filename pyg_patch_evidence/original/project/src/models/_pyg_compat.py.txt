@@ -1,0 +1,27 @@
+"""Scoped compatibility for the PyG eager models on Python 3.15."""
+
+from __future__ import annotations
+
+import inspect
+import typing
+from importlib import import_module
+from typing import Any
+
+inspector = import_module("torch_geometric.inspector")
+
+_eval_type = vars(typing)["_eval_type"]
+_type_params = inspect.signature(_eval_type).parameters.get("type_params")
+
+
+def _compatible_eval_type(value: object, globalns: dict[str, object]) -> object:
+    if isinstance(value, str):
+        value = typing.ForwardRef(value)
+    result: object = _eval_type(value, globalns, None, ())
+    return result
+
+
+if _type_params is not None and _type_params.default is inspect.Parameter.empty:
+    vars(inspector)["eval_type"] = _compatible_eval_type
+
+SAGEConv: Any = import_module("torch_geometric.nn").SAGEConv
+HGTConv: Any = import_module("torch_geometric.nn.conv.hgt_conv").HGTConv

@@ -1,0 +1,12 @@
+name: "elliptic_pp_strict_causal_actor_features_v1"
+
+inputs:
+  wallets_features: "data/raw/elliptic_pp/actors/wallets_features.csv"
+  addr_tx: "data/raw/elliptic_pp/actors/AddrTx_edgelist.csv"
+  tx_addr: "data/raw/elliptic_pp/actors/TxAddr_edgelist.csv"
+  tx_features: "data/raw/elliptic_pp/transactions/txs_features.csv"
+
+outputs:
+  snapshots: "data/processed/elliptic_pp/strict_causal_actor_snapshots.csv"
+  temporal_edges: "data/processed/elliptic_pp/strict_causal_address_edges.csv"
+  manifest: "results/reproducibility/elliptic_pp_strict_causal_builder_manifest.json"

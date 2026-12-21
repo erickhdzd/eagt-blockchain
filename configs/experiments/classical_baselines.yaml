@@ -1,0 +1,57 @@
+name: elliptic_pp_actors_classical_baselines_v1
+dataset_config: configs/datasets/elliptic_pp_actors.yaml
+modeling_index_config: configs/experiments/modeling_index.yaml
+labels:
+  illicit: '1'
+  licit: '2'
+features:
+  exclude_columns:
+  - address
+  - Time step
+preprocessing:
+  imputation_strategy: median
+  standardize_for:
+  - logistic_regression
+models:
+  logistic_regression:
+    enabled: true
+    class_weight: balanced
+    max_iter: 2000
+    solver: lbfgs
+  random_forest:
+    enabled: true
+    n_estimators: 500
+    class_weight: balanced_subsample
+    max_features: sqrt
+    n_jobs: -1
+  hist_gradient_boosting:
+    enabled: true
+    learning_rate: 0.1
+    max_iter: 300
+    max_leaf_nodes: 31
+    l2_regularization: 1.0
+    early_stopping: false
+threshold:
+  selection_metric: f1
+  selection_split: validation
+  selection_scope: temporal_all
+calibration:
+  ece_bins: 15
+  ece_binning: equal_width
+evaluation:
+  scopes:
+  - temporal_all
+  - novel_wallet
+  novel_wallet_definition: Wallet address absent from every chronologically earlier
+    canonical modeling split.
+reproducibility:
+  seeds:
+  - 42
+  - 123
+  - 2026
+  - 2027
+  - 2028
+outputs:
+  metrics: results/metrics/classical_baselines.csv
+  predictions: results/predictions/classical_baselines
+  manifest: results/reproducibility/classical_baselines_manifest.json
